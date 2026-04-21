@@ -1,0 +1,36 @@
+PROJECT MASTER PLAN: HighStep Academy
+Role: Act as a Senior Full-Stack Developer and UI/UX Designer. Objective: Build a professional, multilingual P2P tutoring platform (similar to Schoolhouse.world) for a non-profit educational project in Kyrgyzstan.
+1. IDENTITY & BRANDING
+* Name: HighStep Academy.
+* Target: Students in Kyrgyzstan seeking free, high-quality education.
+* Aesthetic: Modern, Academic, Trustworthy.
+* Colors: Deep Blue (#1e3a8a), Clean White, and Soft Gray accents.
+* Tech Stack: React (Vite), Tailwind CSS, Supabase (Auth & Database).
+2. MULTILINGUAL ENGINE (Crucial)
+The site must support Kyrgyz (KG), Russian (RU), and English (EN). Use a language switcher in the Header.
+* Key Text (Mission):
+    * KG: "HighStep Academy — бул билимге суусаган жаштарды жана тажрыйбалуу менторлорду бириктирген акысыз платформа. Биздин максат — Кыргызстандагы ар бир окуучуга каржылык абалына карабастан, сапаттуу билим алууга мүмкүнчүлүк берүү."
+    * RU: "HighStep Academy — это бесплатная платформа, объединяющая целеустремленных студентов и опытных менторов. Наша цель — дать каждому ученику в Кыргызстане доступ к качественному образованию, независимо от финансовых возможностей."
+3. USER ROLES & DATABASE (Supabase)
+* Authentication: Sign up/Log in via Supabase.
+* Role Selection: During signup, users MUST choose: Student or Mentor.
+* Database Schema: Create a profiles table to store full_name, role, and tutor_credits.
+4. ZOOM INTEGRATION & DASHBOARD
+* No Jitsi/Daily.co. Use Zoom for all meetings.
+* Mentor Flow: On the "Session Dashboard", mentors click "Schedule Session" and MUST provide: Subject, Date, Time, and a Zoom Meeting Link.
+* Student Flow: Students see a list of live/upcoming sessions. Clicking "Join Lesson" must open the provided Zoom Link in a new tab.
+* Leaderboard: Track and display "Tutor Credits" (points earned by mentors for each session).
+5. NAVIGATION & CATEGORIES
+* English Speaking Club
+* Kyrgyz Language Club (Heritage & Language focus)
+* STEM (Algebra, Geometry, Physics, Chemistry)
+* Exam Prep (SAT, MUN training, ORT)
+6. "ABOUT US" & TEAM
+Create 5 professional profile cards with avatars for the founders:
+1. Yryskulova Nuriza
+2. Alimirzaeva Gulzinat
+3. Doolatbekova Tazagul
+4. Kamorzhonova Mukhsina
+7. FOOTER & CONTACTS
+* Add a section for Instagram and Contact Email.
+* Highlight: "100% FREE FOR EVERYONE".
